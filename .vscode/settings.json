@@ -1,0 +1,11 @@
+{
+    "cSpell.ignoreWords": [
+        "pycache"
+    ],
+    "cSpell.words": [
+        "matplotlib",
+        "numpy",
+        "pyplot",
+        "seaborn"
+    ]
+}
